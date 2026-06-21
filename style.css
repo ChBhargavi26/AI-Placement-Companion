@@ -1,0 +1,46 @@
+html{
+    scroll-behavior:smooth;
+}
+body{
+    margin:0;
+    font-family:Arial,sans-serif;
+    background:#f5f7fb;
+}
+
+.navbar{
+    background:#111827;
+}
+
+.hero{
+    padding:100px 20px;
+    background:linear-gradient(
+    135deg,
+    #4f46e5,
+    #7c3aed,
+    #2563eb
+    );
+    color:white;
+    text-align:center;
+}
+
+.hero h1{
+    font-size:55px;
+    font-weight:bold;
+}
+
+.feature-card{
+    background:white;
+    padding:25px;
+    border-radius:20px;
+    box-shadow:0 10px 30px rgba(0,0,0,0.1);
+    transition:0.3s;
+}
+
+.feature-card:hover{
+    transform:translateY(-10px);
+}
+
+.card{
+    border:none;
+    border-radius:20px;
+}
